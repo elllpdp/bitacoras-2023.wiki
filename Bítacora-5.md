@@ -4,3 +4,5 @@ En cuanto a la actividad práctica, durante la clase no realizamos la actividad 
 
 En cuanto a si me fueron de utilidad los conceptos vistos en clases, siento que si y a la vez no por lo mismo que argumente en la bitácora anterior, siento que si me sirvieron, ya que al terminar la clase pude entender el trasfondo del funcionamiento de una cámara, con los elementos y características geométricas que tienen estas, pero a la vez siento que no me sirvió, porque no pude aplicar de manera directa nada de lo que vi en clases, entonces siento que quede medio colgado en cuanto a la parte de progra, y de como se calibra la cámara.
 Como mencione antes no se logró realizar la actividad de esta capacitación debido a que el equipo se atraso con el desafío anterior, algo que podría hacer para tratar de solucionar esto, es llegar a la próxima clase preparado para realizar la actividad que nos esta quedando pendiente de forma mas rápida, y de esa manera dedicarle algo más de tiempo al desafío de la capacitación correspondiente.
+
+*Nota: Mencionar que esta semana realizamos el coffee.
