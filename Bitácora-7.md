@@ -1,3 +1,5 @@
+# Capacitación 4/10
+
 La capacitación del miércoles 4 de octubre se trato mas que nada de una clase expositiva con respecto al machine learning.
 
 En términos de desafío, no hubo desafío, la parte expositiva de la capacitación se extendió y no se alcanzó a trabajar de forma practica en la sesión, por lo que no hay mucho que comentar con respecto a lo que se relaciona con el desafío semanal.
